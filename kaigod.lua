@@ -20,7 +20,7 @@ Config = {
     SoulGuitar = false,
     FarmBoneForx2EXP = false,
     WebhookEnabled = false,
-    WebhookUrl = "",
+    WebhookUrl = "https://discord.com/api/webhooks/1584169949277200466/uLcOu31rLmFl-LV1JYPfhWoGT8FSTuRPsDehIBZWwK3C89Cdnvru1VVntwXz-vixV-39",
     WebhookIntervalMinutes = 5
 }
 
